@@ -31,6 +31,24 @@ Add to `.cursor/mcp.json` or Cursor MCP settings:
 }
 ```
 
+From GitHub (builds `dist` via `prepare` on install):
+
+```json
+{
+  "mcpServers": {
+    "namesilo": {
+      "command": "npx",
+      "args": ["-y", "github:Rezlazy/namesilo-mcp"],
+      "env": {
+        "NAMESILO_API_KEY": "<your-api-key>"
+      }
+    }
+  }
+}
+```
+
+The default branch includes `prepare`. Pin a later release with `github:Rezlazy/namesilo-mcp#v0.1.1` (v0.1.0 does not build from git).
+
 For local development (`.cursor/mcp.json` in this repo):
 
 ```json
