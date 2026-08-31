@@ -5,7 +5,7 @@ import { NameSiloClient } from "./client.js";
 import { registerAllTools } from "./register.js";
 import { assertUniqueToolNames } from "./api/catalog.js";
 
-const PACKAGE_VERSION = "0.1.0";
+const PACKAGE_VERSION = "0.1.1";
 
 const SERVER_INSTRUCTIONS = `MCP wrapper for the NameSilo Domain API (https://www.namesilo.com/api-reference).
 
